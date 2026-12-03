@@ -1,0 +1,9 @@
+$ ./ensure-cluster.sh && ./validate.sh
+
+Summary: 2 resources found in 2 files - Valid: 2, Invalid: 0, Errors: 0, Skipped: 0
+deployment.apps/nextwork-flask-backend created (server dry run)
+service/nextwork-flask-backend created (server dry run)
+PASS: manifests valid
+Set kubectl context to "kind-nextwork-eks-cluster"
+
+[exit code 0]
